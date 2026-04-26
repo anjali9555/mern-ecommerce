@@ -36,7 +36,7 @@ This project demonstrates core e-commerce functionalities such as product browsi
 ### 1. Clone repo
 
 ```
-git clone https://github.com/your-username/your-repo-name.git
+git clone https://github.com/anjali9555/mern-ecommerce.git
 ```
 
 ### 2. Create .env File
